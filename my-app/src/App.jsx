@@ -6,10 +6,10 @@ import { StudentList } from "./student";
 
 function App() {
   const [count, setCount] = useState(0);
-
+  <h2>asdasdasd</h2>;
   return (
     <>
-      <StudentLi></StudentList>
+      <StudentList></StudentList>
     </>
   );
 }
